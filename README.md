@@ -1,6 +1,6 @@
 # Which Step Broke the Agent?
 
-[Paper on Hexagon](https://hexagonmath.org/2612.06816v1) · [Theorem statements](Challenge.lean) · [Proofs](Solution.lean) · [Result index](RESULTS.md)
+[Paper on Hexagon](https://hexagonmath.org/2612.06816v2) · [Theorem statements](Challenge.lean) · [Proofs](Solution.lean) · [Result index](RESULTS.md)
 
 An agent finishes a task and the grader rejects its answer. Suppose you have the failed
 run, the grader and the probabilities of the next answer after every possible history.
